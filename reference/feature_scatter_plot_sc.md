@@ -17,7 +17,7 @@ feature_scatter_plot_sc(
   remove_zeros = TRUE,
   smoothness = 10,
   bins = 60,
-  modality = c("rna", "adt"),
+  modality = c("rna", "adt", "atac"),
   point_size = 2.5,
   point_alpha = 0.5,
   raster = NULL,
@@ -34,11 +34,13 @@ feature_scatter_plot_sc(
 
 - feature_1:
 
-  String. First feature (x-axis), optionally `_rna` / `_adt` suffixed.
+  String. First feature (x-axis), optionally `_rna` / `_adt` / `_atac`
+  suffixed.
 
 - feature_2:
 
-  String. Second feature (y-axis), optionally `_rna` / `_adt` suffixed.
+  String. Second feature (y-axis), optionally `_rna` / `_adt` / `_atac`
+  suffixed.
 
 - geom:
 
@@ -61,7 +63,7 @@ feature_scatter_plot_sc(
 - modality:
 
   String. Fallback modality for unsuffixed features. One of
-  `c("rna", "adt")`.
+  `c("rna", "adt", "atac")`.
 
 - point_size:
 

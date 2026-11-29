@@ -17,7 +17,7 @@ milo_nhood_plot_sc(
   overlap = 1L,
   colour_by = c("logFC", "majority_celltype"),
   show_cells = TRUE,
-  embd_modality = c("rna", "adt", "wnn"),
+  embd_modality = c("rna", "adt", "atac", "wnn"),
   point_size = NULL,
   point_alpha = 0.4,
   raster = NULL,
@@ -66,8 +66,8 @@ milo_nhood_plot_sc(
 
 - embd_modality:
 
-  String. One of `c("rna", "adt", "wnn")`. Modality the embedding is
-  pulled from.
+  String. One of `c("rna", "adt", "atac", "wnn")`. Modality the
+  embedding is pulled from.
 
 - point_size:
 

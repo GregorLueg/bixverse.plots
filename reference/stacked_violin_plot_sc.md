@@ -12,7 +12,7 @@ stacked_violin_plot_sc(
   feature_labels = NULL,
   scale = FALSE,
   clip = NULL,
-  modality = c("rna", "adt"),
+  modality = c("rna", "adt", "atac"),
   palette = BX_PALETTES
 )
 ```
@@ -46,7 +46,7 @@ stacked_violin_plot_sc(
 
 - modality:
 
-  String. One of `c("rna", "adt")`.
+  String. One of `c("rna", "adt", "atac")`.
 
 - palette:
 

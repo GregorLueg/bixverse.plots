@@ -13,8 +13,8 @@ MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.or
 Plotting helpers for [bixverse](https://github.com/GregorLueg/bixverse).
 The parent package already has A LOT of code in it, so the plots live
 here. Every function is plain `ggplot2` under the hood: take the plot,
-add layers, change the theme, done. Pair it with `bixverse` `0.5.x` for
-the single cell side.
+add layers, change the theme, done. Pair it with `bixverse` \>= 0.10.0
+for the single cell side.
 
 ## What’s in the box?
 
@@ -25,6 +25,7 @@ the single cell side.
 | Markers per cluster | [`dot_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/dot_plot_sc.md), [`stacked_violin_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/stacked_violin_plot_sc.md), [`heatmap_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/heatmap_plot_sc.md) |
 | Feature pairs, trajectories | [`feature_scatter_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/feature_scatter_plot_sc.md), [`paga_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/paga_plot_sc.md) |
 | Differential abundance | [`milo_nhood_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/milo_nhood_plot_sc.md) |
+| Single cell ATAC | [`lsi_depth_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/lsi_depth_plot_sc.md), [`tss_profile_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/tss_profile_plot_sc.md), [`fragment_length_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/fragment_length_plot_sc.md) |
 | On/off matrices (SCENIC) | [`plot_binary_heatmap()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_binary_heatmap.md) |
 | Gene set enrichment | [`plot_gsea_enrichment()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_gsea_enrichment.md), [`plot_gse_dotplot()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_gse_dotplot.md), [`plot_blitzgsea_null()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_blitzgsea_null.md), [`plot_blitzgsea_es_null()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_blitzgsea_es_null.md) |
 | Enrichment maps | [`enrichment_map_gsea()`](https://gregorlueg.github.io/bixverse.plots/reference/enrichment_map_gsea.md), [`enrichment_map_oae()`](https://gregorlueg.github.io/bixverse.plots/reference/enrichment_map_oae.md), [`plot_enrichment_map_ggraph()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_enrichment_map_ggraph.md), [`plot_enrichment_map_visnetwork()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_enrichment_map_visnetwork.md) |
@@ -156,6 +157,17 @@ Generate different single cell plots
   : miloR neighbourhood graph over an embedding
 - [`plot_binary_heatmap()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_binary_heatmap.md)
   : Binary heatmap, e.g. SCENIC regulon on/off calls
+
+## Single cell ATAC plotting functions
+
+QC plots for single cell ATAC
+
+- [`lsi_depth_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/lsi_depth_plot_sc.md)
+  : Correlation of each LSI component with sequencing depth
+- [`tss_profile_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/tss_profile_plot_sc.md)
+  : Tn5 insertions around the TSSs
+- [`fragment_length_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/fragment_length_plot_sc.md)
+  : Fragment length distribution
 
 ## Geom extensions
 

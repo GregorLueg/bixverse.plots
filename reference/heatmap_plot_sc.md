@@ -20,7 +20,7 @@ heatmap_plot_sc(
   feature_grouping = NULL,
   scale = TRUE,
   clip = 2.5,
-  modality = c("rna", "adt"),
+  modality = c("rna", "adt", "atac"),
   max_cells_per_group = NULL,
   seed = 42L,
   group_gap = 0.002,
@@ -68,7 +68,7 @@ heatmap_plot_sc(
 
 - modality:
 
-  String. One of `c("rna", "adt")`.
+  String. One of `c("rna", "adt", "atac")`.
 
 - max_cells_per_group:
 

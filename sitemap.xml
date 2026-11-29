@@ -30,6 +30,7 @@
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_dotplot.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_embedding.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_feature_pair.html</loc></url>
+<url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_group_lines.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_joint.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_stacked_violin.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/dot-plot_violin.html</loc></url>
@@ -39,6 +40,7 @@
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/enrichment_map_oae.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/feature_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/feature_scatter_plot_sc.html</loc></url>
+<url><loc>https://gregorlueg.github.io/bixverse.plots/reference/fragment_length_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/get_gsea_enrichment_data.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/heatmap_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/helper_gse_dot_plot.html</loc></url>
@@ -47,6 +49,7 @@
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/joint_plot_sc.data.table.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/joint_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/label_centroids.html</loc></url>
+<url><loc>https://gregorlueg.github.io/bixverse.plots/reference/lsi_depth_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/milo_nhood_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/paga_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/params_plots.html</loc></url>
@@ -70,6 +73,7 @@
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/set_bx_theme.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/stacked_violin_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/theme_bx.html</loc></url>
+<url><loc>https://gregorlueg.github.io/bixverse.plots/reference/tss_profile_plot_sc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/violin_plot_sc.CellQc.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/violin_plot_sc.data.table.html</loc></url>
 <url><loc>https://gregorlueg.github.io/bixverse.plots/reference/violin_plot_sc.html</loc></url>

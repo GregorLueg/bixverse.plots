@@ -12,7 +12,7 @@ dot_plot_sc(
   feature_labels = NULL,
   feature_grouping = NULL,
   scale_exp = TRUE,
-  modality = c("rna", "adt"),
+  modality = c("rna", "adt", "atac"),
   cluster_groups = TRUE,
   palette = c("sequential", "spectral", "viridis", "diverging")
 )
@@ -51,7 +51,7 @@ dot_plot_sc(
 
 - modality:
 
-  String. One of `c("rna", "adt")`.
+  String. One of `c("rna", "adt", "atac")`.
 
 - cluster_groups:
 

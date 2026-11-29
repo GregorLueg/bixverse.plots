@@ -17,8 +17,9 @@ feature_plot_sc(
   feature_labels = NULL,
   scale = FALSE,
   clip = NULL,
-  expr_modality = c("rna", "adt"),
-  embd_modality = c("rna", "adt", "wnn"),
+  expr_modality = c("rna", "adt", "atac"),
+  embd_modality = c("rna", "adt", "atac", "wnn"),
+  expr_sc = NULL,
   point_size = NULL,
   point_alpha = 0.5,
   raster = NULL,
@@ -67,12 +68,22 @@ feature_plot_sc(
 - expr_modality:
 
   String. Modality the expression is pulled from. One of
-  `c("rna", "adt")`.
+  `c("rna", "adt", "atac")`.
 
 - embd_modality:
 
   String. Modality the embedding is pulled from. One of
-  `c("rna", "adt", "wnn")`. Use `"wnn"` for WNN-derived embeddings.
+  `c("rna", "adt", "atac", "wnn")`. Use `"wnn"` for WNN-derived
+  embeddings.
+
+- expr_sc:
+
+  Optional single cell class to take the expression from, e.g. the gene
+  activity of
+  [`bixverse::gene_activity_sc()`](https://gregorlueg.github.io/bixverse/reference/gene_activity_sc.html),
+  while the embedding and `label_by` still come from `object`. Must keep
+  the same cells as `object`. `expr_modality` applies to `expr_sc`. If
+  `NULL` (default), the expression comes from `object`.
 
 - point_size:
 

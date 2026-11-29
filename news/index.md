@@ -1,5 +1,31 @@
 # Changelog
 
+## bixverse.plots 0.4.0
+
+**Features:**
+
+- scATAC QC plots:
+  [`lsi_depth_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/lsi_depth_plot_sc.md),
+  [`tss_profile_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/tss_profile_plot_sc.md)
+  and
+  [`fragment_length_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/fragment_length_plot_sc.md),
+  drawn from
+  [`bixverse::get_lsi_depth_cor()`](https://gregorlueg.github.io/bixverse/reference/get_lsi_depth_cor.html)
+  and
+  [`bixverse::fragment_profiles_sc()`](https://gregorlueg.github.io/bixverse/reference/fragment_profiles_sc.html).
+- `"atac"` is accepted as a modality by the embedding, feature, dot,
+  stacked violin, heatmap, feature scatter, Milo and PAGA plots. Feature
+  pairs take an `_atac` suffix.
+- [`feature_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/feature_plot_sc.md)
+  gains `expr_sc`: colour the embedding of one object by the expression
+  of another with the same cells, e.g. gene activity on the ATAC
+  embedding.
+
+**Changes:**
+
+- Requires `bixverse` \>= 0.10.0. Results of existing plots are
+  unchanged.
+
 ## bixverse.plots 0.3.0
 
 **Changes:**

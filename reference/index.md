@@ -89,6 +89,17 @@ Generate different single cell plots
 - [`plot_binary_heatmap()`](https://gregorlueg.github.io/bixverse.plots/reference/plot_binary_heatmap.md)
   : Binary heatmap, e.g. SCENIC regulon on/off calls
 
+## Single cell ATAC plotting functions
+
+QC plots for single cell ATAC
+
+- [`lsi_depth_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/lsi_depth_plot_sc.md)
+  : Correlation of each LSI component with sequencing depth
+- [`tss_profile_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/tss_profile_plot_sc.md)
+  : Tn5 insertions around the TSSs
+- [`fragment_length_plot_sc()`](https://gregorlueg.github.io/bixverse.plots/reference/fragment_length_plot_sc.md)
+  : Fragment length distribution
+
 ## Geom extensions
 
 Extensions around the ggplot2 universe

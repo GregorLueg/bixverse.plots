@@ -22,7 +22,7 @@ paga_plot_sc(
   node_colour_by = NULL,
   show_cells = TRUE,
   label = TRUE,
-  embd_modality = c("rna", "adt", "wnn"),
+  embd_modality = c("rna", "adt", "atac", "wnn"),
   centroid = c("median", "mean"),
   point_size = NULL,
   point_alpha = 0.4,
@@ -80,8 +80,8 @@ paga_plot_sc(
 
 - embd_modality:
 
-  String. One of `c("rna", "adt", "wnn")`. Modality the embedding is
-  pulled from.
+  String. One of `c("rna", "adt", "atac", "wnn")`. Modality the
+  embedding is pulled from.
 
 - centroid:
 

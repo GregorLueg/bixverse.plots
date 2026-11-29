@@ -11,7 +11,7 @@ embedding_plot_sc(
   colour_by,
   label_by = NULL,
   discrete = NULL,
-  embd_modality = c("rna", "adt", "wnn"),
+  embd_modality = c("rna", "adt", "atac", "wnn"),
   point_size = NULL,
   point_alpha = 0.5,
   raster = NULL,
@@ -49,7 +49,8 @@ embedding_plot_sc(
 - embd_modality:
 
   String. Modality the embedding is pulled from. One of
-  `c("rna", "adt", "wnn")`. Use `"wnn"` for WNN-derived embeddings.
+  `c("rna", "adt", "atac", "wnn")`. Use `"wnn"` for WNN-derived
+  embeddings.
 
 - point_size:
 
